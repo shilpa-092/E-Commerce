@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 14 Pro",
+    "price": 999,
+    "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/y/l/p/-original-imaghxemc3wtcuhb.jpeg?q=70"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "price": 899,
+    "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/p/w/p/-original-imah4zp8tfzndmmh.jpeg?q=70"
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5 Headphones",
+    "price": 349,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/headphone/i/x/v/-original-imahgr29cddeazsx.jpeg?q=70"
+  },
+  {
+    "id": 4,
+    "name": "Apple MacBook Air M2",
+    "price": 1199,
+    "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/computer/c/t/l/-original-imahgfdyftcnhdem.jpeg?q=70"
+  },
+  {
+    "id": 5,
+    "name": "Dell XPS 13",
+    "price": 1099,
+    "image": "https://rukminim2.flixcart.com/image/312/312/jk01bww0/computer/x/5/z/dell-na-thin-and-light-laptop-original-imaf7fy9v5sbfsxp.jpeg?q=70"
+  },
+  {
+    "id": 6,
+    "name": "iPad Pro 12.9",
+    "price": 1099,
+    "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/tablet/j/y/f/-original-imagj73ydv8kbzam.jpeg?q=70"
+  },
+  {
+    "id": 7,
+    "name": "Amazon Echo Dot",
+    "price": 49,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/speaker/smart-speaker/h/8/d/b09zxd1cx2-alexa-original-imah4vzxgg3rnrtp.jpeg?q=70"
+  },
+  {
+    "id": 8,
+    "name": "Nintendo Switch",
+    "price": 299,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/motion-controller/o/u/z/switch-joy-con-l-r-pastel-purple-pastel-green-nintendo-sw-original-imahjphqb8xcefe3.jpeg?q=70"
+  },
+  {
+    "id": 9,
+    "name": "GoPro HERO10",
+    "price": 399,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sports-action-camera/g/u/j/hero13-na-2-27-27-hero13-gopro-original-imah4cg7ya5tmzxh.jpeg?q=70"
+  },
+  {
+    "id": 10,
+    "name": "Fitbit Charge 5",
+    "price": 129,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/battery-charger/k/x/g/galaxy-fit-3-magnetic-usb-c-charger-zorbes-original-imahgwmcnyavytkf.jpeg?q=70"
+  }
+]
